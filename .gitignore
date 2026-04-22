@@ -1,0 +1,33 @@
+# Machine learning
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+.env
+
+# Data
+ML Health/
+*.tsv
+*.parquet
+*.csv
+!dashboard/utils/*.py
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Intermediates / Docs
+*.docx
+*.pages
+ariapitch/
+*.joblib
+
+# Jupyter
+.ipynb_checkpoints

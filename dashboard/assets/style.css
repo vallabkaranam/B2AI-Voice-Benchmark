@@ -1,0 +1,161 @@
+/* ML4Health Dashboard — Dark Glassmorphism Theme */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --bg-primary: #0f0f1a;
+    --bg-secondary: #1a1a2e;
+    --bg-card: rgba(255, 255, 255, 0.04);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --accent-1: #667eea;
+    --accent-2: #764ba2;
+    --text-primary: #e2e8f0;
+    --text-secondary: #94a3b8;
+    --green: #10b981;
+    --yellow: #f59e0b;
+    --orange: #f97316;
+    --red: #ef4444;
+}
+
+/* Global */
+.stApp {
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0f0f1a 0%, #1a1a2e 100%) !important;
+    border-right: 1px solid rgba(255,255,255,0.06);
+}
+
+section[data-testid="stSidebar"] .stMarkdown h1,
+section[data-testid="stSidebar"] .stMarkdown h2,
+section[data-testid="stSidebar"] .stMarkdown h3 {
+    color: #e2e8f0 !important;
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 16px 20px;
+    backdrop-filter: blur(10px);
+}
+
+div[data-testid="stMetric"] label {
+    color: #94a3b8 !important;
+    font-weight: 500;
+    font-size: 0.85rem;
+}
+
+div[data-testid="stMetric"] div[data-testid="stMetricValue"] {
+    color: #e2e8f0 !important;
+    font-weight: 700;
+}
+
+/* Cards / containers */
+div.stExpander {
+    background: rgba(255,255,255,0.03) !important;
+    border: 1px solid rgba(255,255,255,0.06) !important;
+    border-radius: 12px !important;
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    padding: 0.5rem 1.5rem !important;
+    transition: all 0.3s ease !important;
+}
+
+.stButton > button:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.35) !important;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background: rgba(255,255,255,0.04) !important;
+    border-radius: 8px !important;
+    border: 1px solid rgba(255,255,255,0.06) !important;
+    color: #94a3b8 !important;
+    padding: 8px 16px !important;
+}
+
+.stTabs [aria-selected="true"] {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: white !important;
+    border-color: transparent !important;
+}
+
+/* DataFrames */
+.stDataFrame {
+    border-radius: 12px !important;
+    overflow: hidden;
+}
+
+/* Selectbox, multiselect */
+div[data-baseweb="select"] > div {
+    background: rgba(255,255,255,0.06) !important;
+    border-color: rgba(255,255,255,0.1) !important;
+    border-radius: 8px !important;
+}
+
+/* Slider */
+div[data-baseweb="slider"] div[role="slider"] {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+/* Success/Warning/Error boxes */
+.stSuccess, .stAlert {
+    border-radius: 8px !important;
+}
+
+/* Hero gradient text */
+.hero-title {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+}
+
+.hero-subtitle {
+    color: #94a3b8;
+    font-size: 1.1rem;
+    font-weight: 400;
+    margin-bottom: 2rem;
+}
+
+/* Glass card */
+.glass-card {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 16px;
+}
+
+/* Flag indicators */
+.flag-green { color: #10b981; font-weight: 700; }
+.flag-yellow { color: #f59e0b; font-weight: 700; }
+.flag-orange { color: #f97316; font-weight: 700; }
+.flag-red { color: #ef4444; font-weight: 700; }
+
+/* Divider */
+.gradient-divider {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #667eea, #764ba2, transparent);
+    border: none;
+    margin: 2rem 0;
+}
